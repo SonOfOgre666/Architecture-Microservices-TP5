@@ -1,0 +1,11 @@
+metier/ProductDaoImpl.class
+controller/ProductController.class
+metier/CategoryDaoImpl.class
+entities/Product.class
+util/HibernateConfig.class
+controller/CategoryController.class
+entities/Category.class
+Presentation2.class
+dao/IDao.class
+TestHibernate.class
+util/WebConfig.class

@@ -1,0 +1,11 @@
+/home/SonOfOgre/Desktop/TP5/src/main/java/Presentation2.java
+/home/SonOfOgre/Desktop/TP5/src/main/java/TestHibernate.java
+/home/SonOfOgre/Desktop/TP5/src/main/java/controller/CategoryController.java
+/home/SonOfOgre/Desktop/TP5/src/main/java/controller/ProductController.java
+/home/SonOfOgre/Desktop/TP5/src/main/java/dao/IDao.java
+/home/SonOfOgre/Desktop/TP5/src/main/java/entities/Category.java
+/home/SonOfOgre/Desktop/TP5/src/main/java/entities/Product.java
+/home/SonOfOgre/Desktop/TP5/src/main/java/metier/CategoryDaoImpl.java
+/home/SonOfOgre/Desktop/TP5/src/main/java/metier/ProductDaoImpl.java
+/home/SonOfOgre/Desktop/TP5/src/main/java/util/HibernateConfig.java
+/home/SonOfOgre/Desktop/TP5/src/main/java/util/WebConfig.java
